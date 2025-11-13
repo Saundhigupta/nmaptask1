@@ -1,5 +1,5 @@
 # nmaptask1
-This task involved performing a network scan using Nmap, i performed the whole scan on Kali Linux to identify active hosts, open ports, and potential security risks within a /21 subnet (according to my IP address). 
+This task involved performing a network scan using Nmap, I performed the whole scan on Kali Linux to identify active hosts, open ports, and potential security risks within a /21 subnet (according to my IP address). 
 TOOLS USED: -Kali Linux (OS)
 Nmap (Network scanning)
 Wireshark
