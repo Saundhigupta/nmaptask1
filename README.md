@@ -4,7 +4,7 @@ TOOLS USED: -Kali Linux (OS)
 Nmap (Network scanning)
 Wireshark
 Steps Performed-
--> nstalled Nmap using sudo apt install nmap
+->Installed Nmap using sudo apt install nmap
 ->Identified subnet as /21 using ip a
 ->Ping sweep to find live hosts:
   nmap: -sn 192.168.0.0/21 -oG ping_sweep.txt
